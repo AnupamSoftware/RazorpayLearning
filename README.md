@@ -1,0 +1,1 @@
+[![Architecture diagram of anupamsoftware/razorpaylearning](https://gitdiagram.com/anupamsoftware/razorpaylearning/diagram.png)](https://gitdiagram.com/anupamsoftware/razorpaylearning?utm_source=readme&utm_medium=picture)
